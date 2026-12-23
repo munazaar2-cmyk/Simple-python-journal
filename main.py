@@ -3,7 +3,7 @@ import os
 
 FILE_NAME = "journal.txt"
 
-
+hi=1
 def write_entry():
     date = datetime.date.today()
 
