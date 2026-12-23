@@ -1,4 +1,3 @@
-
 import datetime
 import os
 
@@ -10,10 +9,16 @@ def write_entry():
 
     print("\nNew entry")
     title = input("Title: ")
+    
+    mood = input("Rate your mood from 1-10: ")
+    while not mood.isdigit() or not 1 <= int(mood) <= 10:
+        mood = input("Enter a number between 1 and 10: ")
+
     entry = input("Write about your day: ")
 
     with open(FILE_NAME, "a") as file:
         file.write(f"\n{date} - {title}\n")
+        file.write(f"Mood: {mood}/10\n")
         file.write(entry + "\n")
         file.write("-------------------------\n")
 
