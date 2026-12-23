@@ -1,2 +1,2 @@
 # Simple-python-journal
-A journal
+A simple python journal
